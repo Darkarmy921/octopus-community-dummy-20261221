@@ -10,6 +10,3 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: octopusreview/action@v1
-        
-        with:
-          octopus-api-key: oct_invalid_dummy_20261221
